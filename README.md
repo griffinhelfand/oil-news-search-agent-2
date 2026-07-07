@@ -32,7 +32,7 @@ Data files (`head.1.csv`, `oil_data_updated.xlsx`, `news.db`) are excluded from 
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/griffinhelfand/oil-news-search-agent-2.git
 cd oil-news-search-agent
 ```
 
