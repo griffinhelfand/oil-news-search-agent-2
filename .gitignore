@@ -1,0 +1,17 @@
+
+# Secrets
+.env
+
+# Data files
+head.1.csv
+oil_data_updated.xlsx
+news.db
+*.db
+*.sqlite
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc

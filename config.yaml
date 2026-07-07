@@ -1,0 +1,12 @@
+search:
+  query: "oil"
+  days: 30
+  language: "en"
+  page_size: 100
+
+storage:
+  csv_output: "head.1.csv"
+  db_output: "news.db"
+
+api:
+  base_url: "https://newsapi.org/v2/everything"
